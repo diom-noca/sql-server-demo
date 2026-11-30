@@ -1,10 +1,10 @@
 # Microsoft SQL Server: update a row status and download the record
 
-The [Microsoft SQL Server integration](https://noca.ai/integrations/sql-server/) connects Noca to Microsoft SQL Server rows. This demo is a public page with three fictional rows. It does not sign in to a live Microsoft SQL Server account.
+The [Microsoft SQL Server integration](https://noca.ai/integrations/sql-server/) connects Noca to Microsoft SQL Server rows. This demo is a public page that resembles the product, using mock data. It does not sign in to a live account.
 
 ## What the demo does
 
-The list has three fictional rows for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Each has a status. Changing a status downloads an updated record.
+The page is laid out like the product and filled with mock records for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Changing a status downloads an updated record.
 
 There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
 
@@ -26,7 +26,7 @@ flowchart LR
 ## The exact prompt
 
 ```text
-Create a public page that shows a Microsoft SQL Server row list. Prefill three fictional rows for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live Microsoft SQL Server account. No login.
+Create a public page that looks like a SQL Server results grid for table vendor_intake. Show columns company, status, and owner, with three rows for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Changing a status downloads the row. Do not connect a live SQL Server database. No login.
 ```
 
 ## How it works
