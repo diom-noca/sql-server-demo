@@ -2,6 +2,7 @@
 
 A prompt builds a public page with three Microsoft SQL Server rows, and a download when a status changes.
 
+Live demo: https://app.noca.ai/s/rSqWjeR
 Product: https://noca.ai/integrations/sql-server/
 Source: https://github.com/diom-noca/sql-server-demo
 Organization: https://noca.ai/llms.txt

@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/sql-server-demo/
 one_liner: A prompt builds a public page with three Microsoft SQL Server rows, and a download when a status changes.
 product: Microsoft SQL Server Integration
 product_url: https://noca.ai/integrations/sql-server/
-demo_url:
+demo_url: https://app.noca.ai/s/rSqWjeR
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=sql-server-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=sql-server-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the row page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live SQL Server demo at https://app.noca.ai/s/rSqWjeR. It shows fictional rows and does not connect to a live SQL Server database.
   - q: Does this demo connect to a live Microsoft SQL Server account?
     a: No. It uses three fictional rows so the demo does not need a paid Microsoft SQL Server account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a status changes?
